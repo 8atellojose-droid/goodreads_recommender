@@ -1,0 +1,11 @@
+# Branded theme for the Goodreads AI Recommendation Lab.
+# Streamlit reads this automatically when the app is launched from this folder.
+[theme]
+primaryColor = "#e4572e"          # warm "book-spine" orange for buttons/accents
+backgroundColor = "#ffffff"
+secondaryBackgroundColor = "#f5f3ef"   # soft parchment for cards/sidebar
+textColor = "#262220"
+font = "sans serif"
+
+[ui]
+hideTopBar = false

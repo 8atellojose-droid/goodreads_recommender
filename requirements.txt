@@ -1,0 +1,17 @@
+# Goodreads AI Recommendation Lab - dependencies
+# Install with:  pip install -r requirements.txt
+
+# Core data / numerics
+pandas>=2.0
+numpy>=1.24
+
+# Modeling
+scikit-surprise>=1.1.3      # UBCF, IBCF, SVD, BaselineOnly (collaborative filtering)
+scikit-learn>=1.3           # train/CV utilities (also a scikit-surprise dependency)
+
+# App + visualization
+streamlit>=1.30
+plotly>=5.18                # interactive charts and comparisons
+
+# Optional: AI re-ranking layer (the app falls back to a local mock if absent)
+google-generativeai>=0.5    # Gemini API client

@@ -1,0 +1,15 @@
+# PLACEHOLDER — see Ratings.csv and Books.csv in this folder for the real data.
+#
+# The app auto-discovers any CSV in /data whose filename contains "rating"
+# (the ratings file) and one containing "book" (the metadata file). Column names
+# are auto-detected, so you may drop in differently-named files, e.g.:
+#
+#   ratings file : user_id, book_id, rating   (aliases: reviewerID, item_id, stars, score ...)
+#   books file   : book_id, title, authors, average_rating, ratings_count, ...
+#
+# To use a different dataset, replace Ratings.csv / Books.csv here, or point the
+# loader at explicit paths via load_goodreads(ratings_path=..., books_path=...).
+user_id,book_id,rating
+1,1,5
+1,2,3
+2,1,4

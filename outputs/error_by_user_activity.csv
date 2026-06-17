@@ -1,0 +1,5 @@
+segment,activity_range,n,rmse
+Coldest,100–116 ratings,4235,0.8355
+Cooler,117–138 ratings,4134,0.8425
+Warmer,139–182 ratings,4113,0.8452
+Most active,183–200 ratings,3991,0.8598

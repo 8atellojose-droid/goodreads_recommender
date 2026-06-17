@@ -1,0 +1,4 @@
+Model,RMSE,Precision@10,Recall@10,Notes
+Baseline (bias model),0.849,0.6406,0.8104,BaselineOnly: global mean + learned user/item bias (mu + b_u + b_i).
+"IBCF (cosine, k=50)",0.8742,0.6201,0.7889,Item-based CF: 'because you liked X'. Cosine over co-rating patterns.
+"UBCF (pearson, k=50)",1.022,0.6461,0.8169,User-based CF: 'readers like you'. Pearson centers per-user rating bias.

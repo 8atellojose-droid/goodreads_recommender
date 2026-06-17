@@ -1,0 +1,5 @@
+Model,CV RMSE (mean),CV RMSE (std),folds
+SVD (tuned),0.8377,0.0021,5
+SVD (50 factors),0.8474,0.003,5
+"IBCF (cosine, k=50)",0.8668,0.0031,5
+"UBCF (pearson, k=50)",1.0343,0.0036,5
